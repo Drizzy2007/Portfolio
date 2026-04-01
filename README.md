@@ -59,6 +59,7 @@ distribution, lift/drag coefficients, and wake characteristics.
 | Total mesh elements | ~120,000 |
 | y⁺ | ≈ 1 |
 | Convergence criterion | Residuals < 10⁻⁶ |
+| Nodes = 200500 | 
 
 ---
 
